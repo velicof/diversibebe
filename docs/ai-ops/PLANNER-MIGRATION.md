@@ -92,3 +92,9 @@ Ordinea 3 → 5 contează: migrația merge cu clientul vechi, dar clientul nou n
   (`app_private.ai_usage` fără politici — INFO; `consume_bebeasist_quota` SECURITY DEFINER; protecția
   parolelor compromise oprită în Auth). Nimic nou.
 - Preview rulează încă clientul anterior (`1c46088`), compatibil. Push-ul cere aprobare separată.
+
+## Preview (14 nov. 2026, cu aprobarea separată a fondatorului)
+- Push `1c46088..6d123a7` pe `release/v2-rc`; build Vercel `dpl_B9vWvsu2vw8mnCcZVGXXXd1cDShY` READY
+  (preview, nu producție), alias `diversibebe-git-release-v2-rc-velicofs-projects.vercel.app`.
+- Erori la rulare în ultima oră: niciuna. `main` și V1 neschimbate.
+- Urmează: retestul pe iPhone (`IPHONE-RETEST-PLANNER.md`).
