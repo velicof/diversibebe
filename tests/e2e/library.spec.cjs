@@ -1,6 +1,10 @@
 // Full library (291 existing recipes) and the specialist review console, in the real browser.
 const { test, expect } = require("@playwright/test");
 const AxeBuilder = require("@axe-core/playwright").default;
+const path = require("node:path");
+// The candidates staged for review (approved: false), as the photo module lists them.
+const { recipePhotos } = require(path.join(__dirname, "..", "load-ts.cjs")).load("src/features/v2/content/photos.ts");
+const stagedCandidates = Object.values(recipePhotos).filter((p) => !p.approved).length;
 
 const axe = async (page) =>
   (await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze()).violations.map((v) => ({ id: v.id, nodes: v.nodes.map((n) => n.target) }));
@@ -64,12 +68,14 @@ test("the review console lists all 291 recipes, filters the exceptions and expor
 test("the photo gallery shows the candidates locally and approval needs the full checklist", async ({ page }) => {
   await page.goto("/v2/revizie/fotografii", { waitUntil: "networkidle" });
   const items = page.locator(".v2-photo-item");
-  await expect(items).toHaveCount(3);
+  await expect(items).toHaveCount(stagedCandidates);
   const first = items.first();
   // Candidates come only from the review-gated route, never from public/.
   const candidate = first.locator('img[src*="/v2/revizie/foto/"]').first();
+  // Lazy-loaded below the series strip: bring it into view first.
+  await candidate.scrollIntoViewIfNeeded();
   await expect(candidate).toBeVisible();
-  await expect.poll(() => candidate.evaluate((img) => img.complete && img.naturalWidth > 0)).toBe(true);
+  await expect.poll(() => candidate.evaluate((img) => img.complete && img.naturalWidth > 0), { timeout: 20000 }).toBe(true);
   await expect(page.locator('img[src*="/v2/recipes/"]')).toHaveCount(0);
   const approve = first.getByRole("button", { name: "Aprob", exact: true });
   await expect(approve).toBeDisabled();

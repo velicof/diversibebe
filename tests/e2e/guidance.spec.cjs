@@ -56,6 +56,7 @@ test('one allergy recorded in V1: the library stays open, marked; the plan leave
  await addAllergy(a,'ou','Ou');
  await page.goto('/v2/idei');
  await expect(page.getByText(NOTICE).first()).toBeVisible({timeout:30000});
+ await expect(page.locator('.v2-allergy-multiple')).toHaveCount(0);
  await expect(markers(page,'compatible').first()).toBeVisible();
  await expect(page.locator('.v2-recipe-grid article').first()).toBeVisible();
  // Recipes with egg are listed only on request, for reading, and marked.
@@ -96,6 +97,10 @@ test('several allergies and derivatives: butter counts as milk; all apply togeth
  test.skip(!native,'Real GoTrue/PostgREST runtime only');test.setTimeout(150000);
  const a=await signup(page,request);
  await addAllergy(a,'ou','Ou');await addAllergy(a,'iaurt','Iaurt natural');await addAllergy(a,'capsuni','Căpșuni');
+ // Several allergies: the app still offers compatible recipes and says a specialist matters more.
+ await page.goto('/v2/idei');
+ await expect(page.locator('.v2-allergy-multiple').first()).toContainText('pediatrul sau alergologul',{timeout:30000});
+ await expect(markers(page,'compatible').first()).toBeVisible();
  await page.goto('/v2/retete/ou-fiert-soldati-toast');
  const detail=page.locator('.v2-allergy-detail');
  await expect(detail).toContainText('Conține un alergen declarat',{timeout:30000});

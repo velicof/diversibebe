@@ -181,5 +181,9 @@ export function assessRecipe(recipe: RecipeFacts, allergies: ResolvedAllergy[]):
 export const recommendable = (recipe: RecipeFacts, allergies: ResolvedAllergy[]) =>
   assessRecipe(recipe, allergies).status === "compatible";
 
+/** Added when more than one allergy is recorded: the app still plans, and says when a specialist matters most. */
+export const MULTIPLE_ALLERGIES_NOTICE =
+  "Cu mai multe alergii sau cu o alergie confirmată de medic, e bine ca planul de mese să fie discutat cu pediatrul sau alergologul. Aplicația continuă să propună doar rețete în care nu am găsit alergenii înregistrați.";
+
 export const ALLERGY_NOTICE =
   "Recomandările sunt filtrate în funcție de alergiile înregistrate. Verifică întotdeauna ingredientele și etichetele. Pentru gestionarea alergiilor alimentare ale copilului, consultă pediatrul sau alergologul.";

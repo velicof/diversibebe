@@ -107,3 +107,14 @@ test('suggestions and plans use only compatible recipes; the library may show th
   assert.equal(recommend(catalog,f,{...ctx,allergies:[]}).length,all.length,'no allergy: nothing is left out');
   assert.equal(recommend(catalog,f,{...ctx,requiresClinicalGuidance:true}).length,0,'the session pause still stops suggestions');
 });
+
+test('several allergies never switch the planner off: every stage keeps recipes to plan',()=>{
+  const {recommend,initialFilters}=load('src/features/v2/recommendations.ts');
+  const allergies=['ou','iaurt','capsuni','paine'].map((f,i)=>resolveAllergy(rec(f,f+String(i))));
+  const ctx={mode:'live',favorites:[],introduced:[],used:[],excludedIngredients:[],requiresClinicalGuidance:false,allergies};
+  for(const months of [6,8,10,12]){
+    const ok=recommend(catalog,{...initialFilters,months,maxMinutes:30},ctx);
+    assert.ok(ok.length>=5,`stage ${months}: ${ok.length} recipes`);
+    assert.ok(ok.every(r=>assessRecipe(r,allergies).status==='compatible'));
+  }
+});

@@ -25,7 +25,7 @@ import { usePreview } from "./Provider";
 import { SyncStatus } from "./cloud/SyncStatus";
 import { GuestImportPrompt } from "./cloud/GuestImportPrompt";
 import { GrowthTelemetry } from "./growth/Telemetry";
-import { ALLERGY_NOTICE, assessRecipe, type AllergyAssessment } from "./allergy";
+import { ALLERGY_NOTICE, MULTIPLE_ALLERGIES_NOTICE, assessRecipe, type AllergyAssessment } from "./allergy";
 
 const accountsEnabled = Boolean(process.env.NEXT_PUBLIC_V2_SUPABASE_URL);
 const buildStamp = process.env.NEXT_PUBLIC_V2_BUILD;
@@ -343,6 +343,7 @@ export function AllergyNotice({ compact = false }: { compact?: boolean }) {
       <p>
         <strong>Alergii înregistrate: {allergies.map((a) => a.label).join(", ")}.</strong> {ALLERGY_NOTICE}
       </p>
+      {allergies.length > 1 && <p className="v2-allergy-multiple">{MULTIPLE_ALLERGIES_NOTICE}</p>}
       {!compact && (
         <Link href="/v2/profil" prefetch={false} className="v2-text-link">
           Vezi alergiile în Profil <ArrowRight size={16} />
