@@ -33,7 +33,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Clătite de ovăz cu măr ras: clătite mici, moi, tăiate în fâșii de mărimea unui deget, măr ras vizibil.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "fae3ac63ed1fdec5562458a3080a278b84464512d9ebe7bd4b828da036479be0",
     "bytes": {
       "480": 18644,
@@ -52,7 +52,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Iaurt cu unt de migdale: iaurt alb cu un fir subțire de unt de migdale fin amestecat, eventual măr ras fin.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "598f76932ce56c9406dc1a0959132857065f5a124c5d09786e0ee599833e46be",
     "bytes": {
       "480": 15986,
@@ -71,7 +71,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de broccoli cu cartof: piure verde-pal, omogen, fără bucăți, în bol mic, linguriță de silicon.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "eef7d97c023f8e0a38928b126c7607ff3d3e4c5ac25d57d08e2daaae636f121f",
     "bytes": {
       "480": 16170,
@@ -90,7 +90,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Avocado pasat cu lămâie, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "45a01d8bb1d21137a5a8faf95c78bcac72f26bd6e2be920e328b7a6e26e740d4",
     "bytes": {
       "480": 14696,
@@ -109,7 +109,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Banană cu iaurt și scorțișoară, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "5efd0137825f83298d9aa71ff8e223d5035873a1a349547342709533408ccda8",
     "bytes": {
       "480": 15682,
@@ -128,7 +128,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Bol de fasole neagră cu avocado, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "23f6a24fe71de43de88615953c4f5fe8e54e3fcb4ff2fce2a0d069dabdd64e86",
     "bytes": {
       "480": 14388,
@@ -147,7 +147,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Brânză de vaci cu afine: brânză de vaci în bol, afine strivite amestecate (pete violet).",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "80281a3a192a90e99c44d6a1840f4ddb731b68f0a7b8c3ab8284b7a13ab1f015",
     "bytes": {
       "480": 32926,
@@ -166,7 +166,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Brioșe de dovleac și ovăz, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "cb90ed08709ff34a5b783d68168e04e1b8a676e6dbbb66710e6bbfef6d11bbf3",
     "bytes": {
       "480": 22752,
@@ -185,7 +185,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Budincă de broccoli cu brânză, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "40902076de5e39be3353f46a3114aa3cb7630ea8b6b5736c6af475665cc2515e",
     "bytes": {
       "480": 20004,
@@ -204,7 +204,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Budincă de chia cu cocos și mango, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "2b8f2f8a3564018b8e599a794a3989a4b9cfea036c75987965e0af46ee375dca",
     "bytes": {
       "480": 17584,
@@ -223,7 +223,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Budincă de chia cu piersici, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "eb6cf383c62c090898fe7b27a421c358d8da857aea28600ca651440d07aa98e0",
     "bytes": {
       "480": 16688,
@@ -242,7 +242,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Budincă de griș cu fructe, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "8c9339281e15eef0305158e9ac89eaec1016a697e61817a8919713265fa896a1",
     "bytes": {
       "480": 15624,
@@ -261,7 +261,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Budincă de orez cu pere, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "40a535fa3f674bb0ba0e5ce26b1d276f6246d9e8d288c9bfce1384b535ff5586",
     "bytes": {
       "480": 14124,
@@ -280,7 +280,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Cartofi dulci umpluți cu brânză și spanac, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "32ce227ac007cd13fec9329b317f82e9c27c45aced61a85f39de14c553ef2e1a",
     "bytes": {
       "480": 20896,
@@ -299,7 +299,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Clătite clasice cu fructe proaspete, porție pentru copil: bucăți mici din mâncarea familiei, fără sare adăugată; alimentele mici și rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "55981f43bca05194496177b7610b633ff958a5f561317ef7de989c35a3078eb1",
     "bytes": {
       "480": 23926,
@@ -318,7 +318,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Clătite verzi de spanac cu brânză, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "d6aaa5c1791972e0f2f6fd3390e743ac77017b91a68d0024ae26d1e578dc0b5f",
     "bytes": {
       "480": 19966,
@@ -337,7 +337,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Cremă de banane cu unt de arahide, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "dd2b932689be807033e0cfbdd414acf05f5f1798a480d6c87bf246d1fa68fa9f",
     "bytes": {
       "480": 19742,
@@ -356,7 +356,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Curcan cu piure de mazăre, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "7a4861c504abd65f005cdf96723de366130f20ad81b683843611e5ff5165c1d3",
     "bytes": {
       "480": 20752,
@@ -375,7 +375,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Cuscus cu legume mediteraneene: cuscus pufos cu dovlecel și roșie tăiate cubulețe, verdeață.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "4eaafd27ef57a7c92b43ed84af8eeec459525cded30f1ef42a19bdbacc3b634b",
     "bytes": {
       "480": 21816,
@@ -394,7 +394,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Dip de fasole albă cu fasole verde la abur, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "80ba39e128cc1799cf2ed56017562e3cd49dcefdf3866ad21c86726ccaba41b5",
     "bytes": {
       "480": 15268,
@@ -413,7 +413,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Dip de sfeclă cu nuci și castravete: dip roz-magenta, neted, cu bețișoare de castravete curățat.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "3fa0377d597cd91cc2df4218a893e5a10ae538875ec613df83a45c01c0a2c27a",
     "bytes": {
       "480": 16668,
@@ -432,7 +432,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Fasole roșie cu roșii și iaurt, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "ed089496d9803b670341889acb7855027f5601ed1e344a13fa5ad6316504aa7f",
     "bytes": {
       "480": 14754,
@@ -451,7 +451,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Mini frittata cu ardei și brânză, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "8624ba9bc09c1d18276ea075b26a5d3361bc48bc3813af4df8214e113db9a434",
     "bytes": {
       "480": 18964,
@@ -470,7 +470,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Griș cu lapte și fructe de sezon, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "3baf76acd69fd0232187025d1a8bf9f6bf8da1d9f2a293e654b411ff619fd020",
     "bytes": {
       "480": 16646,
@@ -489,7 +489,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Hummus cu castravete și pâine moale, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "2ea66a187bcc258a87a0207d1fa2fb79c2e0172d070d6a43ba63f45aab1874c9",
     "bytes": {
       "480": 18294,
@@ -508,7 +508,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Iaurt cu unt de arahide și banană, porție pentru copil: bucăți moi, cât un deget de adult, care se strivesc ușor între degete.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "6f74284c1aba6b4c229a79eb3f2358583051a3c16120e65bee438ffd3244f024",
     "bytes": {
       "480": 14932,
@@ -527,7 +527,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Mâncare de spanac cu ou: spanac cremos verde închis, ou fiert tare tăiat în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "d2b988d14ce7e7377d222e80b0ceeb36cfffe05ecd7265c6576d736abf5fff12",
     "bytes": {
       "480": 14828,
@@ -546,7 +546,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Măr fiert cu scorțișoară, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "904637412ff6743602b1399255b46a84c3e4087c671fb63a2817912784d69038",
     "bytes": {
       "480": 14472,
@@ -565,7 +565,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Mini quiche cu legume, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "daf09b5a235d24d334c33a2bb441f77e436d4ec94b0dd10a62d0a7c4c3eaa914",
     "bytes": {
       "480": 19316,
@@ -584,7 +584,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Mini muffins de morcov și mere, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "6780161f0bbb98335e8f52f4766276ab376ef34ad72f84354bfceb6cc6a0740d",
     "bytes": {
       "480": 17104,
@@ -603,7 +603,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de năut cu tahini și morcov fiert: hummus neted, bej, morcov fiert în bețișoare moi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "a792deac574ad5ed24a081764a990c4de65f6a175aaa218b4bde4bb27ac6627e",
     "bytes": {
       "480": 18944,
@@ -622,7 +622,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Omletă curcubeu cu legume, porție pentru copil: bucăți moi tăiate cât degetul; tot ce e mic și rotund se zdrobește.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "5b5b7d5a916f8b576e3e49e9884aa1bd1e7419832c04b7ce54c31f8b1a9101bf",
     "bytes": {
       "480": 23956,
@@ -641,7 +641,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Omletă cu morcov ras și brânză, porție pentru copil: bucăți moi tăiate cât degetul; tot ce e mic și rotund se zdrobește.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "3158170093ed9ec91a3a13c6d616a47d142719c26c9e47259911b827f139202e",
     "bytes": {
       "480": 22164,
@@ -660,7 +660,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Orez cremos cu morcov, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "0ecef89dc5680080aac8b846f4782b114638d5065e5d89b6af1cf1503ca3f0e1",
     "bytes": {
       "480": 18162,
@@ -679,7 +679,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Orez cu cocos, curry și ou, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "6eb3210400f14caa01217c6117a692044a2436ca7ca2c94a5de0f46ec80594c2",
     "bytes": {
       "480": 23676,
@@ -698,7 +698,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Orez cremos cu dovleac și brânză de vaci, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "a9f89ed21f622b74d05015adc74c647ae25f2da7ebbe91e9cb8b735ba544916b",
     "bytes": {
       "480": 15396,
@@ -717,7 +717,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Orez cu lapte de cocos și scorțișoară, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "2b64af56d28356d1428cb8f98bfd6390c8d86837deba0503d69d78c57d637b0b",
     "bytes": {
       "480": 19764,
@@ -736,7 +736,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Orez cu lapte și mere fierte, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "d78721ffa444553f24796f8e42042ae94a23b088310682079c2c8a81b1b8572d",
     "bytes": {
       "480": 18922,
@@ -755,7 +755,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Ou fiert moale cu „soldăței\" de toast, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "8795427be6e0772f0533124df3d0e464cfe1a3954dabb21f548b47df27700577",
     "bytes": {
       "480": 19494,
@@ -774,7 +774,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Pain perdu (pâine prăjită în ou) cu fructe: pâine aurie în bețișoare, fructe moi tăiate (banană, căpșuni sferturi).",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "6e0decea1c90bacae3e62ee9b3d69aa107355feb37758659ca1f3c89f53583cf",
     "bytes": {
       "480": 28888,
@@ -793,7 +793,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Paste cu broccoli și ricotta, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "9eb350176f674ef0461f1d8bcb91e86c26706bf267136437ade1be00bad9f68f",
     "bytes": {
       "480": 17132,
@@ -812,7 +812,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Paste de mic dejun cu brânză și ou, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "e2535f8c84f6fa27329ee12d5eb6a75933599792e6519ee312aa8e0116d60662",
     "bytes": {
       "480": 23584,
@@ -831,7 +831,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Paste cu somon și smântânică: fusilli mici, sos cremos pal, spanac tocat, somon fulgi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "4b94e3a209c4fefb66b212432254e38a06baaf457014c502e1f24a62d51f9010",
     "bytes": {
       "480": 18464,
@@ -850,7 +850,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Pere fierte cu ricotta și scorțișoară, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "6c12fbb663ed33440af0048586839b90870d0397e9a7cce356ef223de6288909",
     "bytes": {
       "480": 20238,
@@ -869,7 +869,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de banană & avocado, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "6e3d802d6881cdfad071ba722f4ef9bf2ac6d9f4c78ebaaffc5dcc6c0dfccae5",
     "bytes": {
       "480": 14878,
@@ -888,7 +888,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de cartof dulce cu scorțișoară, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "6e7f16772ccb9110f85d33025e7859e6cc119fece9310caef6133be5636c4bff",
     "bytes": {
       "480": 14830,
@@ -907,7 +907,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de cartof cu spanac și somon, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "5f2857e69418ebbd4510be06f1e99149298563813e14a74371d6e8cff7def0f8",
     "bytes": {
       "480": 19796,
@@ -926,7 +926,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de cod cu morcov și păstârnac, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "b9e42814d221d5925ce55c513ecd4f6beebb260928a42668284fb271bdacd8e9",
     "bytes": {
       "480": 16040,
@@ -945,7 +945,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de conopidă cu pui, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "9cf775cad931fd2fcb370b959a3c4a2d8a76e4a8f1103880bececef04a13defd",
     "bytes": {
       "480": 15748,
@@ -964,7 +964,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de curcan cu morcov și cartof, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "54fabc796a5816c93a9d82c52d29bd6b1f510262174d438aee10db492d2c7f6c",
     "bytes": {
       "480": 17314,
@@ -983,7 +983,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de dovleac cu linte și turmeric, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "dd38451e01ccd7b3101349e55e351f8c3df874a094adfcba376a8e63c4fb24b2",
     "bytes": {
       "480": 17104,
@@ -1002,7 +1002,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de dovlecel, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "31d16bedc498540b8b38a7de7e02997b1de5335ba0273f7415f9cd4d504674af",
     "bytes": {
       "480": 13078,
@@ -1021,7 +1021,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de mazăre cu cartof și curcan, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "b0b0a0597c4429ede2f31afdbf21bd69248b87ff8f8bb771f5f4af194478da7c",
     "bytes": {
       "480": 21518,
@@ -1040,7 +1040,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de mazăre cu cartof dulce, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "6883b94383715307a68f22df2d066507ef320e194bf22dd9011b26b2289773cf",
     "bytes": {
       "480": 13296,
@@ -1059,7 +1059,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de mazăre cu mentă pe pâine moale, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "8d08f08f55951f83dcef9a69db04d4078a8cd8927e6e32633d3c27386c59b2b0",
     "bytes": {
       "480": 24288,
@@ -1078,7 +1078,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de morcov cu fasole verde, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "3a69fb89d69bec3e13d856d7f35bb2a6f8f112f56896b839726e85eeab3130e3",
     "bytes": {
       "480": 20242,
@@ -1097,7 +1097,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de morcov cu pui sfărâmat, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "acdfc94833a5a3a7ff37981777b6a502046c25a83da811bbc6999b94da69407f",
     "bytes": {
       "480": 19424,
@@ -1116,7 +1116,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure morcov & cartof dulce, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "5be334f075a181f5b4289811d4ebae85ee977dd6529d1f9aa377cee28c1c1720",
     "bytes": {
       "480": 14766,
@@ -1135,7 +1135,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de păstârnac cu măr, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "280d65a5cb4059a3dae842d2dc8962cb53636296cbbf1b0456a65ef5c01965b7",
     "bytes": {
       "480": 17126,
@@ -1154,7 +1154,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de păstârnac cu pui și morcov, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "4f1bc55879aabf679a3d4076a5ce84fe26412535bd752604a8e5f71ba5628fcb",
     "bytes": {
       "480": 12766,
@@ -1173,7 +1173,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Terci de ovăz cu piure de prune, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "ed60dc9ba2048601a24f128020b0f863ed15c72709babcf8b7f3716523275e48",
     "bytes": {
       "480": 24120,
@@ -1192,7 +1192,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de pui cu legume, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "bc36c60a72c1e87a1731b41cde4b5d0854e7f3a7cf65dcde789a7032a2bc75fe",
     "bytes": {
       "480": 15374,
@@ -1211,7 +1211,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Piure de sfeclă și morcov, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "73110f16f0b10a09161139e9091956e5287c102d8f492b68e721932a5f2d70f6",
     "bytes": {
       "480": 18510,
@@ -1230,7 +1230,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Mămăligă cu afine, porție pentru copil: bucăți moi, cât un deget de adult, care se strivesc ușor între degete.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "5f04e72977da558b8d9185ff74319e63421c8b68f44ff8d95c1210acd079c7bf",
     "bytes": {
       "480": 17398,
@@ -1249,7 +1249,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Mămăligă cu roșii și ricotta, porție pentru copil: bucăți moi, cât un deget de adult, care se strivesc ușor între degete.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "3305db07f4a8cc5cf810916035caa91c7d6e744ec3afd7bf72de01400cb989f2",
     "bytes": {
       "480": 17524,
@@ -1268,7 +1268,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Porridge de hrișcă cu căpșuni, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "826dd63774ed8a0587926d4860422a768b3a8298cfcd3dbef4b67f18e02d244d",
     "bytes": {
       "480": 22944,
@@ -1287,7 +1287,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Risotto de morcov cu linte roșie, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "9344046fe1fcf9d832bda302953c991f446dc751d28997109bb736eee162d172",
     "bytes": {
       "480": 14732,
@@ -1306,7 +1306,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Salată de ou cu avocado și roșie, porție pentru copil: bucăți moi, cât un deget de adult, care se strivesc ușor între degete.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "8fa836aaf1a04c4eee3b91be6832cd394b4f5af8d84a23f88c4b5fc6f8f1843f",
     "bytes": {
       "480": 23390,
@@ -1325,7 +1325,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Salată de ou cu avocado, porție pentru copil: bucăți moi, cât un deget de adult, care se strivesc ușor între degete.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "32e29a48f3ce4ecc312b2726d60a77a1253a34c24ef084eaf170fb49af0a86d0",
     "bytes": {
       "480": 19494,
@@ -1344,7 +1344,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Omletă de dovlecel, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "652da95812716b61edf59300d13cc2d889938eb98980ab946a8b0b5f027dba1f",
     "bytes": {
       "480": 17746,
@@ -1363,7 +1363,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Scramble de ou cu spanac și cartof dulce, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "55bb83815072730eaf6f9f413d5f880962496d9aef622c1b966edbf295d07281",
     "bytes": {
       "480": 18838,
@@ -1382,7 +1382,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Scramble de ou cu tofu, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "365d11e61dc48758e98cab3e0386049e8490031b8e124ba0da0502f04d02c6d1",
     "bytes": {
       "480": 20156,
@@ -1401,7 +1401,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Smoothie bowl cu fructe și semințe, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "bf944edcdbd9b91be797a4121761893782eae4869d04827dd2f4f3f3fce85ecc",
     "bytes": {
       "480": 17906,
@@ -1420,7 +1420,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Bol de somon cu orez, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "90c21bba0324afa80e201c40d8f7df7d2323c0b8fc20c47b87f37c914957c73a",
     "bytes": {
       "480": 17866,
@@ -1439,7 +1439,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Supă cremă de broccoli: supă cremă verde, netedă, în cană/bol mic, eventual crutoane moi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "c204903f902e385166f560c15035e4e8712c9eb7f18ddd37b4b79601e2501025",
     "bytes": {
       "480": 8488,
@@ -1458,7 +1458,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Supă cremă de conopidă cu cartof, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "52a01a02a93d834604f0e932a30258f047315662e41dec657c1500c1ab680e55",
     "bytes": {
       "480": 11118,
@@ -1477,7 +1477,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Supă cremă de dovleac, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "f69308330208772a193b41779aaf35ece2ff21f39ab7525f3d9626b6da03cd9f",
     "bytes": {
       "480": 18798,
@@ -1496,7 +1496,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Supă de linte cu cocos și turmeric, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "65e3bad2199561bb44eaf0f8c203266f513ec9c26546dd05d78c82d93afcf6b8",
     "bytes": {
       "480": 13916,
@@ -1515,7 +1515,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Tartine cu brânză de vaci și roșii, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "cbf7b07b4b0b1be2d117d120ccafa94bb398b076075bd1cb3ae7a03da8c45173",
     "bytes": {
       "480": 22674,
@@ -1534,7 +1534,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Terci de mei cu banană și scorțișoară, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "4be0207ec112f008053f7ebbac6d0382e498ca600e66df6e16e6dab7fec54a5b",
     "bytes": {
       "480": 11632,
@@ -1553,7 +1553,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Terci mov de ovăz cu afine, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "4abe1b2ad1524cb7266c1b5c705368d53016b90472a639ae6f2dfaa0c8e1c558",
     "bytes": {
       "480": 20462,
@@ -1572,7 +1572,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Terci de orez cu pere, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "caa8aee4a35dcd776cf334acb94e1b7217b38594aea0ceb95665406258148457",
     "bytes": {
       "480": 16520,
@@ -1591,7 +1591,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Terci de ovăz cu piersici, porție pentru copil: piure fin sau terci neted, fără bucăți.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "e4b88d6b92eb92c6a569af6997bc911ae124b0c99b2756e16b07f8332965cf3d",
     "bytes": {
       "480": 12944,
@@ -1610,7 +1610,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Terci de quinoa cu mango, porție pentru copil: piure cu bucățele moi sau pasat grosier, ușor de mestecat cu gingiile.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "642d9845f21b980e9c097fcb05d849cb5d6281e4a3a72b12e9d04ae62551f129",
     "bytes": {
       "480": 18750,
@@ -1629,7 +1629,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Pâine moale cu avocado, porție pentru copil: bucăți moi tăiate cât degetul; tot ce e mic și rotund se zdrobește.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "f90bd8085319b768b2044c6559d686e34fb31d3fe50347826205b60093bcfc1c",
     "bytes": {
       "480": 26178,
@@ -1648,7 +1648,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "French toast cu banană, porție pentru copil: bucăți mici și moi sau mâncare tocată; alimentele rotunde se taie în sferturi.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "e5059fab207724ebf39402ab649cacf210bedabd53d2674888cb9ce00032a0e3",
     "bytes": {
       "480": 17844,
@@ -1667,7 +1667,7 @@ export const recipePhotos: Record<string, RecipePhotoAsset> = {
     "height": 900,
     "alt": "Toast cu ricotta, avocado și susan, porție pentru copil: bucăți moi tăiate cât degetul; tot ce e mic și rotund se zdrobește.",
     "aiGenerated": true,
-    "approved": false,
+    "approved": true,
     "sourceSha256": "d9810771fd0bbaf211227651545b5b2025dd99fae12d27f1ceaf5fdc373b868e",
     "bytes": {
       "480": 17560,

@@ -5,7 +5,7 @@
 (etapele 6–12, 7 zile, mesele implicite, 30 min) și pe primul ecran din Descoperă.*
 
 ## Situație
-- Catalog publicat: **289** rețete. În aplicație acum: **0** fotografii aprobate; 3 candidate pregătite
+- Catalog publicat: **289** rețete. În aplicație acum: **87** fotografii publicate (29 nov. 2026); 9 de regenerat
   (vizibile doar prin ruta de revizie protejată); restul au prezentare cu pictogramă sau ilustrație.
 - Imagini generate de Antigravity: **106** fișiere pentru **96** rețete (toate trec verificarea tehnică; **niciuna
   aprobată vizual**). Previzualizări WebP: `content/gemini-import/review/`.

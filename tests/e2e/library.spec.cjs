@@ -2,8 +2,9 @@
 const { test, expect } = require("@playwright/test");
 const AxeBuilder = require("@axe-core/playwright").default;
 const path = require("node:path");
-// The candidates staged for review (approved: false), as the photo module lists them.
+// Every photo in the module (candidates and published ones); the gallery lists them all with their status.
 const { recipePhotos } = require(path.join(__dirname, "..", "load-ts.cjs")).load("src/features/v2/content/photos.ts");
+const allPhotos = Object.keys(recipePhotos).length;
 const stagedCandidates = Object.values(recipePhotos).filter((p) => !p.approved).length;
 
 const axe = async (page) =>
@@ -68,15 +69,16 @@ test("the review console lists all 291 recipes, filters the exceptions and expor
 test("the photo gallery shows the candidates locally and approval needs the full checklist", async ({ page }) => {
   await page.goto("/v2/revizie/fotografii", { waitUntil: "networkidle" });
   const items = page.locator(".v2-photo-item");
-  await expect(items).toHaveCount(stagedCandidates);
-  const first = items.first();
-  // Candidates come only from the review-gated route, never from public/.
-  const candidate = first.locator('img[src*="/v2/revizie/foto/"]').first();
+  await expect(items).toHaveCount(allPhotos);
+  // Candidates come only from the review-gated route, never from public/; published photos are static files.
+  await expect(page.locator('.v2-photo-item img[src*="/v2/revizie/foto/"]')).toHaveCount(stagedCandidates);
+  const first = stagedCandidates ? items.filter({ has: page.locator('img[src*="/v2/revizie/foto/"]') }).first() : items.first();
+  const image = first.locator(stagedCandidates ? 'img[src*="/v2/revizie/foto/"]' : 'img[src*="/v2/recipes/"]').first();
   // Lazy-loaded below the series strip: bring it into view first.
-  await candidate.scrollIntoViewIfNeeded();
-  await expect(candidate).toBeVisible();
-  await expect.poll(() => candidate.evaluate((img) => img.complete && img.naturalWidth > 0), { timeout: 20000 }).toBe(true);
-  await expect(page.locator('img[src*="/v2/recipes/"]')).toHaveCount(0);
+  await image.scrollIntoViewIfNeeded();
+  await expect(image).toBeVisible();
+  await expect.poll(() => image.evaluate((img) => img.complete && img.naturalWidth > 0), { timeout: 20000 }).toBe(true);
+  if (!stagedCandidates) await expect(first).toContainText("aprobată");
   const approve = first.getByRole("button", { name: "Aprob", exact: true });
   await expect(approve).toBeDisabled();
   for (const box of await first.locator(".v2-photo-checklist input").all()) await box.check();

@@ -10,7 +10,7 @@
 | Listă de cumpărături | din toate mesele, cantități adunate pe unitate, se recalculează la orice schimbare |
 | Alergii | filtrare pe ingrediente (cumulativ, derivate, neverificate excluse din plan), niciun blocaj; mesaj medical + mesaj nou pentru mai multe alergii |
 | Mobil | E2E pe 390×844, emulare telefon cu touch (Chromium) și WebKit (motorul Safari). **Fără test pe iPhone/Android real** |
-| Fotografii | 0 publicate; **87 pregătite** ca candidate (aprobare umană necesară); 9 de refăcut |
+| Fotografii | **87 publicate** (aprobate de fondator 29 nov., prin pipeline: decide → publish); 9 de refăcut |
 
 ## Verificări rulate (codul `827b6c5`)
 Typecheck, lint V2, build: OK · unitare + DB: **161/161** · E2E Chromium: toate trec (3 omise, ca întotdeauna) ·
@@ -36,7 +36,7 @@ E2E WebKit: toate trec, cu excepția testului cunoscut „Tab pe linkuri” (com
   1. Testul fondatorului pe iPhone real (și un Android) — baza nu arată încă nicio folosire a planificatorului nou.
   2. Notă de confidențialitate V2 pentru datele despre alergii (date despre sănătate) + consimțământ — text de aprobat de fondator
      (schița de conținut în `BETA-GO-NOGO.md` §6).
-  3. Aprobarea fotografiilor (opțional pentru lansare, dar face V2 prezentabil).
+  3. ~~Aprobarea fotografiilor~~ — făcut 29 nov.: 87 publicate (reviewer „Fondator DiversiBebe”, condiții: termsUrl Antigravity + Gemini API).
   4. SMTP: sau configurat, sau beta anunțată „doar cu Google”.
 - **P2:** butonul BebeAsist pe `/acces-beta` (fișier V1 comun); în plan, rândurile arată pictograma chiar dacă rețeta are fotografie;
   Next 16.2.0 pe `main`; cheile Vercel de marcat Sensitive; protecția parolelor compromise.

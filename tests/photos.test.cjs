@@ -6,15 +6,24 @@ const {recipePhotos}=load('src/features/v2/content/photos.ts');
 const manifest=require('../docs/ai-ops/photos/manifest.json');
 const repo=path.join(__dirname,'..');
 
+// When every staged photo has been published there is no real candidate left: one approved photo is then
+// turned back into a candidate inside the test's own module instance (the files on disk are not touched).
+function withCandidate(env){
+  const load=loader(env),photos=load('src/features/v2/content/photos.ts').recipePhotos;
+  let ids=Object.keys(photos).filter((k)=>!photos[k].approved);
+  if(!ids.length){ids=[Object.keys(photos)[0]];photos[ids[0]]={...photos[ids[0]],approved:false};}
+  return {catalog:load('src/features/v2/catalog.ts'),ids};
+}
+
 test('an unapproved photo never appears in an online build; local preview shows it for review',()=>{
-  const candidates=Object.entries(recipePhotos).filter(([,p])=>!p.approved).map(([id])=>id);
-  assert.ok(candidates.length>=1,'the pilot candidates are staged');
-  const live=loader({NEXT_PUBLIC_V2_CONTENT_MODE:''})('src/features/v2/catalog.ts');
-  const preview=loader({NEXT_PUBLIC_V2_CONTENT_MODE:'preview'})('src/features/v2/catalog.ts');
-  for(const id of candidates){
-    assert.equal(live.findAnyRecipe(id).photo,undefined,`${id} hidden online`);
-    assert.equal(preview.findAnyRecipe(id).photo.approved,false,`${id} visible locally as a candidate`);
-  }
+  const live=withCandidate({NEXT_PUBLIC_V2_CONTENT_MODE:''}),preview=withCandidate({NEXT_PUBLIC_V2_CONTENT_MODE:'preview'});
+  assert.ok(live.ids.length>=1);
+  for(const id of live.ids)assert.equal(live.catalog.findAnyRecipe(id).photo,undefined,`${id} hidden online`);
+  for(const id of preview.ids)assert.equal(preview.catalog.findAnyRecipe(id).photo.approved,false,`${id} visible locally as a candidate`);
+  // Published photos do appear online.
+  const online=loader({NEXT_PUBLIC_V2_CONTENT_MODE:''})('src/features/v2/catalog.ts');
+  for(const [id,p] of Object.entries(recipePhotos).filter(([,x])=>x.approved))
+    assert.equal(online.findAnyRecipe(id).photo.approved,true,`${id} published, visible online`);
 });
 
 test('every photo has 480/800/1200 WebP variants, 4:3, ≤150 KB at 800w, traceable to the reviewed original',()=>{
@@ -42,7 +51,8 @@ test('photo decisions must come from a person; publish refuses without approval 
   const before=fs.readFileSync(path.join(repo,'docs/ai-ops/photos/manifest.json'),'utf8');
   const decide=spawnSync(process.execPath,['scripts/photo-import.cjs','decide',tmp],{cwd:repo,encoding:'utf8'});
   assert.notEqual(decide.status,0);assert.match(decide.stderr,/persoană/);
-  const id=Object.keys(recipePhotos).find((k)=>!recipePhotos[k].approved);
+  // A recipe without an approved decision: a staged candidate, otherwise one still waiting for its image.
+  const id=Object.keys(recipePhotos).find((k)=>!recipePhotos[k].approved)||manifest.photos.find((e)=>!['approved','published'].includes(e.imageStatus)).recipeId;
   const publish=spawnSync(process.execPath,['scripts/photo-import.cjs','publish',id],{cwd:repo,encoding:'utf8'});
   assert.notEqual(publish.status,0);assert.match(publish.stderr,/Nu public/);
   assert.equal(fs.readFileSync(path.join(repo,'docs/ai-ops/photos/manifest.json'),'utf8'),before,'manifest untouched');
@@ -51,7 +61,8 @@ test('photo decisions must come from a person; publish refuses without approval 
 
 test('candidates are reachable only through the review-gated route, never as static files',async()=>{
   const {photoUrl}=load('src/features/v2/content/photos.ts');
-  const [id,p]=Object.entries(recipePhotos).find(([,x])=>!x.approved);
+  const [id,asset]=Object.entries(recipePhotos).find(([,x])=>!x.approved)||Object.entries(recipePhotos)[0];
+  const p={...asset,approved:false};
   assert.equal(photoUrl(p,800),`/v2/revizie/foto/${id}/800`);
   assert.equal(photoUrl({...p,approved:true},800),`${p.base}-800.webp`);
   // The proxy (review gate) runs for the candidate URL: the matcher only skips static asset extensions.

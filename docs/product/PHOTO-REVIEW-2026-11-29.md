@@ -5,7 +5,7 @@
 `mustNotAppear` și stilul (ceramică crem mată, lemn deschis, in bej, accesorii salvie, 4:3, fără text). Nu e o validare medicală.
 
 - Pe disc: **106** imagini pentru **96** rețete (`content/gemini-import/incoming`, originalele neatinse).
-- În aplicație acum: **0** fotografii publicate.
+- În aplicație acum: **0** fotografii publicate. **Actualizare 29 nov.:** fondatorul a aprobat toate cele 87; publicate prin `decide` + `publish` (vezi `docs/ai-ops/photos/decisions-2026-11-29.json`).
 - Trec pre-verificarea: **87** rețete (versiunea aleasă mai jos). De refăcut: **9**.
 
 ## De refăcut (nu se publică)
